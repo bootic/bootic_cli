@@ -34,7 +34,7 @@ qué datos darte acceso. Para eso corremos:
     $ bootic setup
 
 Te va a hacer algunas preguntas, pero el resumen es que debes entrar a 
-https://auth.bootic.net/dev/cli, seguir los pasos, y luego copiar las 
+https://start.onbolder.com/dev/credentials, seguir los pasos, y luego copiar las 
 credenciales de acceso que veas ahí. 
 
 Esto sólo hay que hacerlo una vez, por si aca.
